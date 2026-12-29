@@ -1,0 +1,26 @@
+# Compiled output
+bin/
+bin-test/
+*.class
+sources.txt
+
+# Real database credentials (only config/db.properties.example is committed)
+config/db.properties
+db.properties
+.env
+
+# IDE / OS files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
+out/
+.DS_Store
+Thumbs.db
+*.log
+
+# Maven output
+target/

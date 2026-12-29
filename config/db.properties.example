@@ -1,0 +1,9 @@
+# Copy this file to  config/db.properties  and edit the values.
+# config/db.properties is listed in .gitignore - never commit real credentials.
+#
+# Alternatively set the environment variables
+#   VRMS_DB_URL, VRMS_DB_USER, VRMS_DB_PASSWORD   (they override this file).
+
+db.url=jdbc:mysql://localhost:3306/vrms_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+db.user=your_mysql_user
+db.password=your_mysql_password
